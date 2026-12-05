@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="40" viewBox="0 0 1000 40">
+<defs><linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".25" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset=".75" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="40"/></clipPath></defs>
+<g clip-path="url(#c)"><g><path d="M0 20 Q 50 2 100 20 T 200 20 T 300 20 T 400 20 T 500 20 T 600 20 T 700 20 T 800 20 T 900 20 T 1000 20 T 1100 20 T 1200 20" fill="none" stroke="url(#ac)" stroke-width="2.5"/><animateTransform attributeName="transform" type="translate" from="-200 0" to="0 0" dur="4s" repeatCount="indefinite"/></g></g>
+<circle cx="500" cy="20" r="4" fill="#a78bfa"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle></svg>

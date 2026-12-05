@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70">
+<defs><linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="70" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1000" height="70" fill="#0d1117"/>
+<rect width="300" height="70" fill="url(#sw)"><animateTransform attributeName="transform" type="translate" values="-300 0;1000 0" dur="5s" repeatCount="indefinite"/></rect>
+<rect width="8" height="70" fill="url(#ac)"/></g>
+<rect x=".5" y=".5" width="999" height="69" rx="14" fill="none" stroke="#30363d"/>
+<text x="34" y="30" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="14" fill="#22d3ee">// 02</text>
+<text x="34" y="56" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="4" fill="#e6edf3">TECH STACK</text>
+<g transform="translate(940 35)"><circle r="14" fill="none" stroke="url(#ac)" stroke-width="2" stroke-dasharray="6 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/></circle><circle r="4" fill="#a78bfa"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle></g>
+</svg>

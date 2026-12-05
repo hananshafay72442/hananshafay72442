@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410">
+<defs>
+<linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#171236"/></linearGradient>
+<clipPath id="type"><rect x="40" y="62" height="30" width="0"><animate attributeName="width" from="0" to="330" dur="1.2s" begin=".3s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect width="1000" height="410" rx="18" fill="url(#bg)" stroke="#30363d"/>
+<rect width="1000" height="44" rx="18" fill="#ffffff" fill-opacity=".05"/><rect y="26" width="1000" height="18" fill="#ffffff" fill-opacity=".05"/>
+<circle cx="28" cy="22" r="6" fill="#ff5f57"/><circle cx="50" cy="22" r="6" fill="#febc2e"/><circle cx="72" cy="22" r="6" fill="#28c840"/>
+<text x="500" y="27" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="14" fill="#8b9bd6">hanan@github: ~</text>
+<g clip-path="url(#type)"><text x="40" y="84" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18"><tspan fill="#34d399">hanan@github</tspan><tspan fill="#8b9bd6">:</tspan><tspan fill="#60a5fa">~</tspan><tspan fill="#8b9bd6">$ </tspan><tspan fill="#e6edf3">neofetch</tspan></text></g>
+<g transform="translate(180 220)">
+<polygon points="0,-110 95,-55 95,55 0,110 -95,55 -95,-55" fill="#0b1020" fill-opacity=".6" stroke="url(#ac)" stroke-width="3"/>
+<polygon points="0,-90 78,-45 78,45 0,90 -78,45 -78,-45" fill="none" stroke="#22d3ee" stroke-opacity=".5" stroke-dasharray="6 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/></polygon>
+<text y="16" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="54" font-weight="800" fill="url(#ac)">HS</text>
+<text y="140" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" fill="#6b7aa8">// hello, world</text>
+</g>
+<g opacity="0" transform="translate(360 128)"><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="1.6s" fill="freeze"/>
+<text font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#22d3ee" font-weight="700">Name</text><text x="120" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#6b7aa8">→</text><text x="150" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#e6edf3">Hanan Shafay</text></g>
+<g opacity="0" transform="translate(360 158)"><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="1.9500000000000002s" fill="freeze"/>
+<text font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#22d3ee" font-weight="700">Handle</text><text x="120" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#6b7aa8">→</text><text x="150" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#e6edf3">@hananshafay72442</text></g>
+<g opacity="0" transform="translate(360 188)"><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="2.3s" fill="freeze"/>
+<text font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#22d3ee" font-weight="700">Role</text><text x="120" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#6b7aa8">→</text><text x="150" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#e6edf3">Developer &amp; lifelong learner</text></g>
+<g opacity="0" transform="translate(360 218)"><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="2.65s" fill="freeze"/>
+<text font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#22d3ee" font-weight="700">Focus</text><text x="120" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#6b7aa8">→</text><text x="150" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#e6edf3">Building · Learning · Shipping</text></g>
+<g opacity="0" transform="translate(360 248)"><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.0s" fill="freeze"/>
+<text font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#22d3ee" font-weight="700">Mindset</text><text x="120" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#6b7aa8">→</text><text x="150" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#e6edf3">Curious, consistent, open to feedback</text></g>
+<g opacity="0" transform="translate(360 278)"><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.35s" fill="freeze"/>
+<text font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#22d3ee" font-weight="700">Status</text><text x="120" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#6b7aa8">→</text><text x="150" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#e6edf3">Open to collaborate</text></g>
+<g opacity="0" transform="translate(360 308)"><animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.6999999999999997s" fill="freeze"/>
+<text font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#22d3ee" font-weight="700">Find me</text><text x="120" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#6b7aa8">→</text><text x="150" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="18" fill="#e6edf3">github.com/hananshafay72442</text></g>
+
+<rect x="360" y="342" width="28" height="14" rx="3" fill="#22d3ee"/><rect x="394" y="342" width="28" height="14" rx="3" fill="#a78bfa"/><rect x="428" y="342" width="28" height="14" rx="3" fill="#f472b6"/><rect x="462" y="342" width="28" height="14" rx="3" fill="#34d399"/><rect x="496" y="342" width="28" height="14" rx="3" fill="#fbbf24"/><rect x="530" y="342" width="28" height="14" rx="3" fill="#fb7185"/>
+<rect x="360" y="368" width="11" height="20" fill="#22d3ee"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
