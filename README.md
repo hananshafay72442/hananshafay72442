@@ -1,50 +1,37 @@
-<img src="https://raw.githubusercontent.com/hananshafay72442/hananshafay72442/main/assets/signal-run.svg" alt="Signal Run, Hanan Shafay’s illustrated profile banner" width="100%" />
+<img src="https://raw.githubusercontent.com/hananshafay72442/hananshafay72442/main/assets/margalla.svg" alt="Hanan Shafay · Web applications and desktop software. Faisal Mosque against the Margalla Hills at dusk." width="100%">
 
-# Hanan Shafay
+[Selected work](#selected-work)　·　[Toolkit](#toolkit)　·　[Public repositories](https://github.com/hananshafay72442?tab=repositories)
 
-I’m a full-stack developer. I build web applications with React, Flask and MySQL, and desktop software with C++ and Qt or Java and JavaFX.
+I’m Hanan. I build web apps with React and Flask, and desktop software with Qt and JavaFX. One project you can explore here is a marketplace where a tradesperson can set up a profile by speaking Urdu.
 
-[Explore my repositories](https://github.com/hananshafay72442?tab=repositories) · [See my recent work](https://github.com/hananshafay72442?tab=overview) · [Browse my tools](#toolkit)
+## Selected work
 
-## Featured project
+### [Roshan Rozgar　·　روشن روزگار](https://github.com/hananshafay72442/roshan-rozgar)
 
-### [Roshan Rozgar · روشن روزگار](https://github.com/hananshafay72442/roshan-rozgar)
+A neighbourhood marketplace for skilled trades in Islamabad and Rawalpindi. A worker records an introduction. A customer finds someone nearby, discusses the job by voice or text, and agrees on a price in rupees.
 
-A neighbourhood marketplace for skilled trades in Islamabad and Rawalpindi. Workers can introduce themselves by voice, and customers can find someone nearby, agree on a price in rupees and book the job.
+[Browse the code ↗](https://github.com/hananshafay72442/roshan-rozgar)　·　[Run it locally ↗](https://github.com/hananshafay72442/roshan-rozgar#run-locally)　·　[Latest commits ↗](https://github.com/hananshafay72442/roshan-rozgar/commits/main/)
 
 <details>
-<summary><strong>Explore the worker experience</strong></summary>
+<summary><strong>Behind the interface</strong> — turning a voice note into a profile</summary>
 
-A worker records an introduction in Urdu, Roman Urdu or English. The app extracts their trade, neighbourhood and experience into a draft they can correct before publishing. Once a customer sends a job request, both people can exchange text or voice notes.
+A worker can describe their trade in Urdu, Roman Urdu or English. The app drafts a profile from the recording. Before publishing, the worker can listen back and correct their name, neighbourhood, trade or experience.
 
-[Explore the React frontend](https://github.com/hananshafay72442/roshan-rozgar/tree/main/frontend)
+[Explore the frontend](https://github.com/hananshafay72442/roshan-rozgar/tree/main/frontend)
 
 </details>
 
 <details>
-<summary><strong>See how a booking works</strong></summary>
+<summary><strong>Behind the booking</strong> — keeping two customers from booking the same worker</summary>
 
-Either person can counter a price. When the other person accepts, the backend confirms the booking and marks the worker as booked in a single database transaction. That keeps two customers from confirming the same worker at the same time.
+Both people can make a counteroffer. When one accepts, the API confirms the booking and marks the worker as booked in the same database transaction. Completing or cancelling the job releases the worker according to their availability setting.
 
-[Explore the Flask backend](https://github.com/hananshafay72442/roshan-rozgar/tree/main/backend)
-
-</details>
-
-<details>
-<summary><strong>Try the project locally</strong></summary>
-
-The project includes a React frontend, a Flask API and a Docker Compose service for MySQL. The setup guide covers Windows, Linux and macOS.
-
-[Open the setup guide](https://github.com/hananshafay72442/roshan-rozgar#run-locally)
+[Explore the backend](https://github.com/hananshafay72442/roshan-rozgar/tree/main/backend)
 
 </details>
 
 ## Toolkit
 
-| What I build | Tools I use |
-| --- | --- |
-| Web interfaces | React, Vite, GSAP |
-| APIs and data models | Python, Flask, SQLAlchemy, MySQL |
-| Desktop applications | C++ with Qt, Java with JavaFX |
-
-For questions about Roshan Rozgar, [visit the project on GitHub](https://github.com/hananshafay72442/roshan-rozgar).
+| Interfaces | Services & data | Desktop |
+| :--- | :--- | :--- |
+| React · Vite · GSAP | Python · Flask · SQLAlchemy · MySQL | C++ · Qt · Java · JavaFX |
