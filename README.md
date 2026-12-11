@@ -15,7 +15,19 @@
 
 ## Languages and tools
 
-<img align="right" src="./assets/pixel-workbench.webp" width="30%" alt="Indigo pixel-art workstation with web, desktop, and audio windows.">
+<p align="center">
+  <a href="https://www.python.org/" title="Python"><img src="./assets/stack/python.svg" alt="Python" width="38" height="38"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="./assets/stack/javascript.svg" alt="JavaScript" width="38" height="38"></a>
+  <a href="https://isocpp.org/" title="C++"><img src="./assets/stack/cpp.svg" alt="C++" width="38" height="38"></a>
+  <a href="https://dev.java/" title="Java"><img src="./assets/stack/java.svg" alt="Java" width="38" height="38"></a>
+  <a href="https://flask.palletsprojects.com/" title="Flask"><img src="./assets/stack/flask.svg" alt="Flask" width="38" height="38"></a>
+  <a href="https://react.dev/" title="React"><img src="./assets/stack/react.svg" alt="React" width="38" height="38"></a>
+  <a href="https://vite.dev/" title="Vite"><img src="./assets/stack/vite.svg" alt="Vite" width="38" height="38"></a>
+  <a href="https://www.sqlalchemy.org/" title="SQLAlchemy"><img src="./assets/stack/sqlalchemy.svg" alt="SQLAlchemy" width="38" height="38"></a>
+  <a href="https://www.mysql.com/" title="MySQL"><img src="./assets/stack/mysql.svg" alt="MySQL" width="38" height="38"></a>
+  <a href="https://www.pingcap.com/tidb/" title="TiDB"><img src="./assets/stack/tidb.svg" alt="TiDB" width="38" height="38"></a>
+  <a href="https://www.qt.io/" title="Qt"><img src="./assets/stack/qt.svg" alt="Qt" width="38" height="38"></a>
+</p>
 
 **Languages** &nbsp; `Python` `JavaScript` `SQL` `C++` `Java`
 
@@ -25,11 +37,11 @@
 
 **Coursework** &nbsp; C++ Advanced, Cisco Networking Academy
 
-<br clear="right">
-
 ## Projects
 
 ### Compose
+
+<img align="right" src="./assets/projects/compose.webp" width="150" alt="Collaboration board with a shared document, chat bubble, and team members.">
 
 A full-stack workspace for student project teams. Each room brings together chat, shared documents, files, visual boards, deadlines, and video meetings.
 
@@ -45,7 +57,11 @@ Socket.IO signals room updates, Yjs and Hocuspocus sync shared documents, and We
 
 </details>
 
+<br clear="right">
+
 ### Vector
+
+<img align="right" src="./assets/projects/vector.webp" width="150" alt="Satellite with solar panels, a dish antenna, and an orbital path.">
 
 A desktop satellite catalog for looking up and managing records by catalog ID.
 
@@ -59,13 +75,21 @@ A C++ binary search tree indexes the records. QML defines the interface and C++ 
 
 </details>
 
+<br clear="right">
+
 ### School Management System
+
+<img align="right" src="./assets/projects/school-management.webp" width="150" alt="Student roster in a file organizer with a graduation cap.">
 
 A desktop application for school administration.
 
 `Java` `JavaFX`
 
+<br clear="right">
+
 ### Roshan Rozgar
+
+<img align="right" src="./assets/projects/roshan-rozgar.webp" width="150" alt="Repair shop with a wrench in the window and a voice waveform above the roof.">
 
 An AI hackathon project for finding skilled tradespeople in Islamabad and Rawalpindi. Workers can record an introduction in Urdu, Roman Urdu, or English, then review the profile drafted from it.
 
