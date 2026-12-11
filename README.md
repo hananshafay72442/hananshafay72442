@@ -1,33 +1,39 @@
-<h1 align="center">Full-stack development</h1>
 <p align="center">
-  <strong>Python · Flask · React · MySQL</strong><br>
-  C++ with Qt · Java with JavaFX
+  <img src="./assets/terminal-intro.gif" width="100%" alt="Hanan Shafay in pixel lettering beside an indigo CRT terminal with a blinking cursor.">
 </p>
 
 <p align="center">
-  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-203B39?style=flat-square&amp;logo=python&amp;logoColor=F7D9AF"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-203B39?style=flat-square&amp;logo=javascript&amp;logoColor=F7D9AF"></a>
-  <a href="https://dev.mysql.com/doc/"><img alt="SQL" src="https://img.shields.io/badge/SQL-203B39?style=flat-square&amp;logo=mysql&amp;logoColor=F7D9AF"></a>
-  <a href="https://isocpp.org/"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B-203B39?style=flat-square&amp;logo=cplusplus&amp;logoColor=F7D9AF"></a>
-  <a href="https://dev.java/"><img alt="Java" src="https://img.shields.io/badge/Java-203B39?style=flat-square&amp;logo=openjdk&amp;logoColor=F7D9AF"></a>
+  <strong>Full-stack development with Python, Flask, React, and MySQL</strong><br>
+  Desktop development with C++ / Qt and Java / JavaFX
 </p>
-
-<img src="https://raw.githubusercontent.com/hananshafay72442/hananshafay72442/main/assets/margalla.svg" width="100%" alt="Hanan Shafay, software developer. Faisal Mosque against the Margalla Hills at dusk.">
 
 <p align="center">
-  <a href="#compose">Compose</a> ·
-  <a href="#vector">Vector</a> ·
-  <a href="#school-management-system">School Management System</a> ·
-  <a href="#roshan-rozgar">Roshan Rozgar</a>
+  <a href="#languages-and-tools">Languages and tools</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="https://github.com/hananshafay72442?tab=repositories">Repositories</a>
 </p>
 
-## Selected projects
+## Languages and tools
+
+<img align="right" src="./assets/pixel-workbench.webp" width="30%" alt="Indigo pixel-art workstation with web, desktop, and audio windows.">
+
+**Languages** &nbsp; `Python` `JavaScript` `SQL` `C++` `Java`
+
+**Web** &nbsp; Flask, React, Vite, SQLAlchemy, MySQL and TiDB
+
+**Desktop** &nbsp; Qt Quick and QML for C++, JavaFX for Java
+
+**Coursework** &nbsp; C++ Advanced, Cisco Networking Academy
+
+<br clear="right">
+
+## Projects
 
 ### Compose
 
-**Full-stack web app** · A workspace for student project teams. Each room brings together conversations, shared documents, files, visual boards, deadlines, and video meetings.
+A full-stack workspace for student project teams. Each room brings together chat, shared documents, files, visual boards, deadlines, and video meetings.
 
-**Stack** · Python, Flask, SQLAlchemy, JavaScript, React, Vite, and TiDB (MySQL-compatible)
+`Python` `Flask` `SQLAlchemy` `React` `Vite` `TiDB (MySQL-compatible)`
 
 [Live app](https://createcompose.com) · [Source code](https://github.com/hananshafay72442/Compose) · [Architecture](https://github.com/hananshafay72442/Compose/blob/main/docs/architecture.md)
 
@@ -35,48 +41,42 @@
 
 <summary>How live collaboration works</summary>
 
-Socket.IO signals room updates, Yjs and Hocuspocus sync collaborative documents, and WebRTC handles calls and screen sharing.
+Socket.IO signals room updates, Yjs and Hocuspocus sync shared documents, and WebRTC handles calls and screen sharing.
 
 </details>
 
 ### Vector
 
-**C++ desktop app** · A desktop project for searching and managing a catalog of satellite records.
+A desktop satellite catalog for looking up and managing records by catalog ID.
 
-**Stack** · C++20, Qt 6, Qt Quick, QML, and CMake
+`C++20` `Qt 6` `Qt Quick` `QML` `CMake`
 
 <details>
 
 <summary>How the catalog is structured</summary>
 
-A generic C++ binary search tree indexes records by catalog ID. The desktop interface is written in QML, with view models in C++.
+A C++ binary search tree indexes the records. QML defines the interface and C++ view models connect it to the catalog.
 
 </details>
 
 ### School Management System
 
-**Java desktop app** · A JavaFX application for school administration.
+A desktop application for school administration.
 
-**Stack** · Java and JavaFX
+`Java` `JavaFX`
 
 ### Roshan Rozgar
 
-**AI hackathon project** · A marketplace for skilled trades in Islamabad and Rawalpindi. Workers can describe their trade by voice in Urdu, Roman Urdu, or English, then review and correct the profile draft before publishing.
+An AI hackathon project for finding skilled tradespeople in Islamabad and Rawalpindi. Workers can record an introduction in Urdu, Roman Urdu, or English, then review the profile drafted from it.
 
-**Stack** · Python, Flask, SQLAlchemy, MySQL, React, Vite, GSAP, and Google Gemini
+`Python` `Flask` `SQLAlchemy` `MySQL` `React` `Vite` `GSAP` `Google Gemini`
 
-[Source code](https://github.com/hananshafay72442/roshan-rozgar) · [Run it locally](https://github.com/hananshafay72442/roshan-rozgar#run-locally)
+[Source code](https://github.com/hananshafay72442/roshan-rozgar) · [Local setup](https://github.com/hananshafay72442/roshan-rozgar#run-locally)
 
 <details>
 
-<summary>What happens when a booking is accepted</summary>
+<summary>How bookings avoid conflicts</summary>
 
-Customers and workers can counter each other’s offers. When one accepts, the API confirms the booking and reserves the worker in one database transaction so two customers cannot book them at once.
+Customers and workers can counter each other’s offers. Accepting an offer confirms the booking and reserves the worker in a single database transaction.
 
 </details>
-
----
-
-**Coursework** · C++ Advanced, Cisco Networking Academy · STL containers, algorithms, and templates
-
-[Browse public repositories](https://github.com/hananshafay72442?tab=repositories)
