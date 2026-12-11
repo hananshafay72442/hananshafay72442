@@ -1,54 +1,82 @@
-<img src="https://raw.githubusercontent.com/hananshafay72442/hananshafay72442/main/assets/margalla.svg" alt="Hanan Shafay · Web applications and desktop software. Faisal Mosque against the Margalla Hills at dusk." width="100%">
+<h1 align="center">Full-stack development</h1>
+<p align="center">
+  <strong>Python · Flask · React · MySQL</strong><br>
+  C++ with Qt · Java with JavaFX
+</p>
 
-[Compose](#compose)　·　[Roshan Rozgar](#roshan-rozgar)　·　[Toolkit](#toolkit)　·　[Public repositories](https://github.com/hananshafay72442?tab=repositories)
+<p align="center">
+  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-203B39?style=flat-square&amp;logo=python&amp;logoColor=F7D9AF"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-203B39?style=flat-square&amp;logo=javascript&amp;logoColor=F7D9AF"></a>
+  <a href="https://dev.mysql.com/doc/"><img alt="SQL" src="https://img.shields.io/badge/SQL-203B39?style=flat-square&amp;logo=mysql&amp;logoColor=F7D9AF"></a>
+  <a href="https://isocpp.org/"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B-203B39?style=flat-square&amp;logo=cplusplus&amp;logoColor=F7D9AF"></a>
+  <a href="https://dev.java/"><img alt="Java" src="https://img.shields.io/badge/Java-203B39?style=flat-square&amp;logo=openjdk&amp;logoColor=F7D9AF"></a>
+</p>
 
-I’m Hanan Shafay, a student developer in Pakistan. I build web apps with React and Flask and desktop software with Qt and JavaFX. I’m currently working on Compose, a shared workspace for student teams.
+<img src="https://raw.githubusercontent.com/hananshafay72442/hananshafay72442/main/assets/margalla.svg" width="100%" alt="Hanan Shafay, software developer. Faisal Mosque against the Margalla Hills at dusk.">
 
-## Selected work
+<p align="center">
+  <a href="#compose">Compose</a> ·
+  <a href="#vector">Vector</a> ·
+  <a href="#school-management-system">School Management System</a> ·
+  <a href="#roshan-rozgar">Roshan Rozgar</a>
+</p>
+
+## Selected projects
 
 ### Compose
 
-Compose gives student groups a room for the whole project. Teammates can chat, edit documents together, pin references to a visual board, and track deadlines. On mobile, conversations are grouped by room so teammates can pick up where they left off.
+**Full-stack web app** · A workspace for student project teams. Each room brings together conversations, shared documents, files, visual boards, deadlines, and video meetings.
 
-[Try Compose ↗](https://createcompose.com)　·　[Browse the code ↗](https://github.com/hananshafay72442/Compose)　·　[Read the architecture ↗](https://github.com/hananshafay72442/Compose/blob/main/docs/architecture.md)
+**Stack** · Python, Flask, SQLAlchemy, JavaScript, React, Vite, and TiDB (MySQL-compatible)
+
+[Live app](https://createcompose.com) · [Source code](https://github.com/hananshafay72442/Compose) · [Architecture](https://github.com/hananshafay72442/Compose/blob/main/docs/architecture.md)
 
 <details>
-<summary><strong>How a room stays in sync</strong></summary>
 
-Yjs and Hocuspocus handle concurrent document edits. Socket.IO alerts room members when something changes, and the browser fetches the updated data from Flask. Meetings use WebRTC for audio, video, and screen sharing.
+<summary>How live collaboration works</summary>
 
-[Explore workspaces and tools](https://github.com/hananshafay72442/Compose/blob/main/docs/features/workspaces.md)
+Socket.IO signals room updates, Yjs and Hocuspocus sync collaborative documents, and WebRTC handles calls and screen sharing.
 
 </details>
+
+### Vector
+
+**C++ desktop app** · A desktop project for searching and managing a catalog of satellite records.
+
+**Stack** · C++20, Qt 6, Qt Quick, QML, and CMake
+
+<details>
+
+<summary>How the catalog is structured</summary>
+
+A generic C++ binary search tree indexes records by catalog ID. The desktop interface is written in QML, with view models in C++.
+
+</details>
+
+### School Management System
+
+**Java desktop app** · A JavaFX application for school administration.
+
+**Stack** · Java and JavaFX
 
 ### Roshan Rozgar
 
-Roshan Rozgar (روشن روزگار) is a neighbourhood marketplace for skilled trades in Islamabad and Rawalpindi. A worker can record an introduction in Urdu. A customer finds someone nearby, discusses the job by voice or text, and agrees on a price in rupees.
+**AI hackathon project** · A marketplace for skilled trades in Islamabad and Rawalpindi. Workers can describe their trade by voice in Urdu, Roman Urdu, or English, then review and correct the profile draft before publishing.
 
-[Browse the code ↗](https://github.com/hananshafay72442/roshan-rozgar)　·　[Run it locally ↗](https://github.com/hananshafay72442/roshan-rozgar#run-locally)　·　[Latest commits ↗](https://github.com/hananshafay72442/roshan-rozgar/commits/main/)
+**Stack** · Python, Flask, SQLAlchemy, MySQL, React, Vite, GSAP, and Google Gemini
+
+[Source code](https://github.com/hananshafay72442/roshan-rozgar) · [Run it locally](https://github.com/hananshafay72442/roshan-rozgar#run-locally)
 
 <details>
-<summary><strong>Behind the interface</strong> — turning a voice note into a profile</summary>
 
-A worker can describe their trade in Urdu, Roman Urdu or English. The app drafts a profile from the recording. Before publishing, the worker can listen back and correct their name, neighbourhood, trade or experience.
+<summary>What happens when a booking is accepted</summary>
 
-[Explore the frontend](https://github.com/hananshafay72442/roshan-rozgar/tree/main/frontend)
+Customers and workers can counter each other’s offers. When one accepts, the API confirms the booking and reserves the worker in one database transaction so two customers cannot book them at once.
 
 </details>
 
-<details>
-<summary><strong>Behind the booking</strong> — keeping two customers from booking the same worker</summary>
-
-Both people can make a counteroffer. When one accepts, the API confirms the booking and marks the worker as booked in the same database transaction. Completing or cancelling the job releases the worker according to their availability setting.
-
-[Explore the backend](https://github.com/hananshafay72442/roshan-rozgar/tree/main/backend)
-
-</details>
-
-## Toolkit
-
-| Interfaces | Services & data | Desktop |
-| :--- | :--- | :--- |
-| React · Vite · GSAP | Python · Flask · SQLAlchemy · MySQL · TiDB | C++ · Qt · Java · JavaFX |
+---
 
 **Coursework** · C++ Advanced, Cisco Networking Academy · STL containers, algorithms, and templates
+
+[Browse public repositories](https://github.com/hananshafay72442?tab=repositories)
