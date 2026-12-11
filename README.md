@@ -41,9 +41,7 @@
 
 ### Compose
 
-<img align="right" src="./assets/projects/compose.webp" width="150" alt="Collaboration board with a shared document, chat bubble, and team members.">
-
-A full-stack workspace for student project teams. Each room brings together chat, shared documents, files, visual boards, deadlines, and video meetings.
+<img align="right" src="./assets/projects/compose.png" width="120" height="86" alt="Collaboration board with a shared document, chat bubble, and team members."> A full-stack workspace for student project teams. Each room brings together chat, shared documents, files, visual boards, deadlines, and video meetings.
 
 `Python` `Flask` `SQLAlchemy` `React` `Vite` `TiDB (MySQL-compatible)`
 
@@ -57,13 +55,9 @@ Socket.IO signals room updates, Yjs and Hocuspocus sync shared documents, and We
 
 </details>
 
-<br clear="right">
-
 ### Vector
 
-<img align="right" src="./assets/projects/vector.webp" width="150" alt="Satellite with solar panels, a dish antenna, and an orbital path.">
-
-A desktop satellite catalog for looking up and managing records by catalog ID.
+<img align="right" src="./assets/projects/vector.png" width="120" height="86" alt="Satellite with solar panels, a dish antenna, and an orbital path."> A desktop satellite catalog for looking up and managing records by catalog ID.
 
 `C++20` `Qt 6` `Qt Quick` `QML` `CMake`
 
@@ -75,23 +69,15 @@ A C++ binary search tree indexes the records. QML defines the interface and C++ 
 
 </details>
 
-<br clear="right">
-
 ### School Management System
 
-<img align="right" src="./assets/projects/school-management.webp" width="150" alt="Student roster in a file organizer with a graduation cap.">
+<img align="right" src="./assets/projects/school-management.png" width="120" height="86" alt="Student roster in a file organizer with a graduation cap."> A desktop application for school administration.
 
-A desktop application for school administration.
-
-`Java` `JavaFX`
-
-<br clear="right">
+`Java` `JavaFX`<br clear="right">
 
 ### Roshan Rozgar
 
-<img align="right" src="./assets/projects/roshan-rozgar.webp" width="150" alt="Repair shop with a wrench in the window and a voice waveform above the roof.">
-
-An AI hackathon project for finding skilled tradespeople in Islamabad and Rawalpindi. Workers can record an introduction in Urdu, Roman Urdu, or English, then review the profile drafted from it.
+<img align="right" src="./assets/projects/roshan-rozgar.png" width="120" height="86" alt="Repair shop with a wrench in the window and a voice waveform above the roof."> An AI hackathon project for finding skilled tradespeople in Islamabad and Rawalpindi. Workers can record an introduction in Urdu, Roman Urdu, or English, then review the profile drafted from it.
 
 `Python` `Flask` `SQLAlchemy` `MySQL` `React` `Vite` `GSAP` `Google Gemini`
 
