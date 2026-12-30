@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/terminal-intro.gif" width="100%" alt="Hanan Shafay in pixel lettering beside an indigo CRT terminal with a blinking cursor.">
+  <picture>
+    <img src="./assets/hanan-shafay.svg" width="100%" alt="Hanan Shafay">
+  </picture>
 </p>
 
 <p align="center">
@@ -41,52 +43,69 @@
 
 ### Compose
 
-<img align="right" src="./assets/projects/compose.png" width="120" height="86" alt="Collaboration board with a shared document, chat bubble, and team members."> A full-stack workspace for student project teams. Each room brings together chat, shared documents, files, visual boards, deadlines, and video meetings.
+<picture><img align="right" src="./assets/projects/compose.png" width="120" height="86" alt=""></picture> A shared workspace for student teams. Members can write together, sketch on a whiteboard, share files, track deadlines and join a call without leaving their project room.
 
-`Python` `Flask` `SQLAlchemy` `React` `Vite` `TiDB (MySQL-compatible)`
+`Python` `Flask` `SQLAlchemy` `React` `Vite` `TiDB`
 
 [Live app](https://createcompose.com) · [Source code](https://github.com/hananshafay72442/Compose) · [Architecture](https://github.com/hananshafay72442/Compose/blob/main/docs/architecture.md)
 
 <details>
+<summary>How live collaboration works and who built it</summary>
 
-<summary>How live collaboration works</summary>
-
-Socket.IO signals room updates, Yjs and Hocuspocus sync shared documents, and WebRTC handles calls and screen sharing.
+- **Shared documents.** Yjs merges edits when two people type at once. A separate Hocuspocus service keeps their editors in sync, while Flask checks who can open the document.
+- **Meetings.** Socket.IO coordinates who joins a call. WebRTC carries audio, video and screen sharing.
+- **Reopening a chat.** The browser [keeps up to 150 messages per chat](https://github.com/hananshafay72442/Compose/blob/main/frontend/src/features/messaging/chatCache.js) across 20 recent conversations. Reopen one within five minutes and you can read the cached history while the app checks for updates.
+- **Contributors.** [Hanan Shafay](https://github.com/hananshafay72442) worked on chat, file caching and mobile PDF viewing. [Mohid Ahmed](https://github.com/MohidAhmed6115) worked on meetings, the Visual Board and the Video Workbench.
 
 </details>
 
 ### Vector
 
-<img align="right" src="./assets/projects/vector.png" width="120" height="86" alt="Satellite with solar panels, a dish antenna, and an orbital path."> A desktop satellite catalog for looking up and managing records by catalog ID.
+<picture><img align="right" src="./assets/projects/vector.png" width="120" height="86" alt=""></picture> A desktop satellite simulator. Schedule launches, follow a countdown, look up satellites by catalog ID and review telemetry alerts.
 
 `C++20` `Qt 6` `Qt Quick` `QML` `CMake`
 
+[Source code](https://github.com/hananshafay72442/Vector) · [Data structures](https://github.com/hananshafay72442/Vector/tree/main/src/core/data_structures)
+
 <details>
+<summary>How Vector finds satellites and schedules launches</summary>
 
-<summary>How the catalog is structured</summary>
-
-A C++ binary search tree indexes the records. QML defines the interface and C++ view models connect it to the catalog.
+- **Catalog.** C++ view models connect the QML screens to the catalog. A separate storage class reads and writes satellite records as JSON.
+- **Search.** On startup, the [catalog](https://github.com/hananshafay72442/Vector/blob/main/src/features/satellites/application/SatelliteCatalog.cpp) builds a balanced binary search tree from sorted IDs. Exact lookups take `O(log n)` time while the tree stays balanced. Adding many IDs in order can slow them down.
+- **Launches.** Three queues hold pending launches by priority. Within each queue, the oldest request goes first. A stack puts the latest result at the top of the launch history.
 
 </details>
 
 ### School Management System
 
-<img align="right" src="./assets/projects/school-management.png" width="120" height="86" alt="Student roster in a file organizer with a graduation cap."> A desktop application for school administration.
+<picture><img align="right" src="./assets/projects/school-management.png" width="120" height="86" alt=""></picture> A desktop app for school administration, fees and library loans. Teachers record attendance and grades, while students can check results, download fee challans and borrow books.
 
-`Java` `JavaFX`<br clear="right">
+`Java` `JavaFX` `FXML` `Maven` `Apache PDFBox`
+
+[Source code](https://github.com/MohidAhmed6115/School-Management-System) · [Project structure](https://github.com/MohidAhmed6115/School-Management-System#project-structure)
+
+<details>
+<summary>How the three modules work together and who built them</summary>
+
+- **Shared records.** The school, fee and library modules have separate JavaFX controllers. The fee module syncs with the student roster, so staff only enter each student once.
+- **Semester lookups.** At startup, [SchoolDataStore](https://github.com/MohidAhmed6115/School-Management-System/blob/main/src/main/java/com/util/SchoolDataStore.java) loads attendance and results from local files into memory. A lookup searches just the selected semester’s records without rereading the files.
+- **Contributors.** [Hanan Shafay](https://github.com/hananshafay72442) built the school module. [Mohid Ahmed](https://github.com/MohidAhmed6115) built the library and worked with [Umair Hassan](https://github.com/umairhassan1509) on fees.
+
+</details>
 
 ### Roshan Rozgar
 
-<img align="right" src="./assets/projects/roshan-rozgar.png" width="120" height="86" alt="Repair shop with a wrench in the window and a voice waveform above the roof."> An AI hackathon project for finding skilled tradespeople in Islamabad and Rawalpindi. Workers can record an introduction in Urdu, Roman Urdu, or English, then review the profile drafted from it.
+<picture><img align="right" src="./assets/projects/roshan-rozgar.png" width="120" height="86" alt=""></picture> A hackathon project that connects customers with tradespeople in Islamabad and Rawalpindi. Workers can introduce themselves by voice in Urdu, Roman Urdu or English and review their profile before submitting it.
 
-`Python` `Flask` `SQLAlchemy` `MySQL` `React` `Vite` `GSAP` `Google Gemini`
+`Python` `Flask` `SQLAlchemy` `MySQL` `React` `Vite` `GSAP` `Google Gemini` `Groq`
 
 [Source code](https://github.com/hananshafay72442/roshan-rozgar) · [Local setup](https://github.com/hananshafay72442/roshan-rozgar#run-locally)
 
 <details>
+<summary>How voice profiles, search and bookings work</summary>
 
-<summary>How bookings avoid conflicts</summary>
-
-Customers and workers can counter each other’s offers. Accepting an offer confirms the booking and reserves the worker in a single database transaction.
+- **Voice profiles.** The [voice API](https://github.com/hananshafay72442/roshan-rozgar/blob/main/backend/app/main/voice.py) uses Groq or Gemini to draft a profile. Flask checks the trade and neighbourhood against known options and leaves unrecognised fields blank for the worker to fill in.
+- **Nearby search.** Customers can filter by trade and see available workers in their city ordered by distance. One [grouped query](https://github.com/hananshafay72442/roshan-rozgar/blob/main/backend/app/services/marketplace.py) calculates ratings for all workers, saving a separate query for each profile.
+- **Booking.** When either side accepts a price, [one MySQL transaction](https://github.com/hananshafay72442/roshan-rozgar/blob/main/backend/app/main/jobs.py) checks the price, confirms the job and reserves the worker. If another customer has already booked them, the transaction rolls back.
 
 </details>
