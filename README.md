@@ -50,7 +50,7 @@
 [Live app](https://createcompose.com) · [Source code](https://github.com/hananshafay72442/Compose) · [Architecture](https://github.com/hananshafay72442/Compose/blob/main/docs/architecture.md)
 
 <details>
-<summary>How live collaboration works and who built it</summary>
+<summary>Live editing, calls and chat</summary>
 
 - **Shared documents.** Yjs merges edits when two people type at once. A separate Hocuspocus service keeps their editors in sync, while Flask checks who can open the document.
 - **Meetings.** Socket.IO coordinates who joins a call. WebRTC carries audio, video and screen sharing.
@@ -68,7 +68,7 @@
 [Source code](https://github.com/hananshafay72442/Vector) · [Data structures](https://github.com/hananshafay72442/Vector/tree/main/src/core/data_structures)
 
 <details>
-<summary>How Vector finds satellites and schedules launches</summary>
+<summary>Search and launch queues</summary>
 
 - **Catalog.** C++ view models connect the QML screens to the catalog. A separate storage class reads and writes satellite records as JSON.
 - **Search.** On startup, the [catalog](https://github.com/hananshafay72442/Vector/blob/main/src/features/satellites/application/SatelliteCatalog.cpp) builds a balanced binary search tree from sorted IDs. Exact lookups take `O(log n)` time while the tree stays balanced. Adding many IDs in order can slow them down.
@@ -85,7 +85,7 @@
 [Source code](https://github.com/MohidAhmed6115/School-Management-System) · [Project structure](https://github.com/MohidAhmed6115/School-Management-System#project-structure)
 
 <details>
-<summary>How the three modules work together and who built them</summary>
+<summary>Shared student records</summary>
 
 - **Shared records.** The school, fee and library modules have separate JavaFX controllers. The fee module syncs with the student roster, so staff only enter each student once.
 - **Semester lookups.** At startup, [SchoolDataStore](https://github.com/MohidAhmed6115/School-Management-System/blob/main/src/main/java/com/util/SchoolDataStore.java) loads attendance and results from local files into memory. A lookup searches just the selected semester’s records without rereading the files.
@@ -102,7 +102,7 @@
 [Source code](https://github.com/hananshafay72442/roshan-rozgar) · [Local setup](https://github.com/hananshafay72442/roshan-rozgar#run-locally)
 
 <details>
-<summary>How voice profiles, search and bookings work</summary>
+<summary>Voice profiles and bookings</summary>
 
 - **Voice profiles.** The [voice API](https://github.com/hananshafay72442/roshan-rozgar/blob/main/backend/app/main/voice.py) uses Groq or Gemini to draft a profile. Flask checks the trade and neighbourhood against known options and leaves unrecognised fields blank for the worker to fill in.
 - **Nearby search.** Customers can filter by trade and see available workers in their city ordered by distance. One [grouped query](https://github.com/hananshafay72442/roshan-rozgar/blob/main/backend/app/services/marketplace.py) calculates ratings for all workers, saving a separate query for each profile.
